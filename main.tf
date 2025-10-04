@@ -4,7 +4,7 @@ provider "aws" {
 
 resource "aws_key_pair" "example" {
   key_name   = "terraform-demo-project"
-  public_key = file("/home/anant2005ch/.ssh/id_rsa.pub")
+  public_key = file("~/.ssh/id_rsa.pub") # you have to replace it with your public key location
 
 }
 
@@ -75,7 +75,7 @@ resource "aws_instance" "server" {
   connection {
     type        = "ssh"
     user        = "ubuntu"
-    private_key = file("/home/anant2005ch/.ssh/id_rsa")
+    private_key = file("~/.ssh/id_rsa") # you have to replace it with your private key location
     host        = self.public_ip
   }
 
