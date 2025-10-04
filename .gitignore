@@ -1,0 +1,13 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# SSH keys
+*.pem
+id_rsa
+id_rsa.pub
+
+# Python files
+__pycache__/
+*.pyc
